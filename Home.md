@@ -1,0 +1,79 @@
+<h2><a href="http://dknife.github.io">강영민 홈페이지로 돌아가기</a></h2>
+
+###2016-2학기 동명대학교 게임공학과
+
+### 3D 그래픽스 프로그래밍 (2016학년도 2학기)
+--------------------------------
+
+수업의 목표: 게임과 3차원 콘텐츠 제작에 필요한 그래픽스 관련 지식을 이해하고 OpenGL을 이용하여 구현한다.
+
+[[성적확인]]
+
+#### 강의 교재
+
+게임프로그래머를 위한 수학과 OpenGL 프로그래밍 - 강영민 - GS인터비전
+
+
+
+------------------
+
+#### 실습
+
+-----------------------
+
+#### 강의 노트 
+
+[강의 1 - 강의 소개]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec1_Intro.pdf)
+
+[강의 2 - 그래픽스 소개]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)
+
+[강의 3 - OpenGL 실습 시작]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
+
+[강의 4 - 변환]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
+
+[강의 5 - 카메라]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec5_OGLCamera.pdf)
+
+[강의 6 - 조명 1]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec6_OGLLightingA.pdf)
+
+[강의 7 - 조명 2]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec7_OGLLightingB.pdf)
+
+[강의 8 - 텍스처]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec8_textureA.pdf)
+
+[강의 9 - 다중 텍스처]
+(https://github.com/dknife/201502_Graphics/raw/master/LectureNotes/Lec9_multitexture.pdf)
+
+----------------
+
+[강의 7 보조 자료 메시 데이터]
+(https://github.com/dknife/201502_Graphics/tree/master/ExCodes/Data)
+[female1.sms](https://github.com/dknife/201502_Graphics/raw/master/ExCodes/Data/female1.sms)
+
+[강의 8 보조 자료 - STB Image Loader]
+
+[STBImage.cpp](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.cpp)
+[STBImage.h](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.h)
+
+#### 과제
+
+
+
+#### 수시평가
+
+
+
+
+#### 자원
+
+MS Windows용 freeglut 라이브러리: 
+
+[32비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_32.zip)
+
+[64비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_64.zip)
