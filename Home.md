@@ -14,6 +14,9 @@
 게임프로그래머를 위한 수학과 OpenGL 프로그래밍 - 강영민 - GS인터비전
 
 
+#### 과제
+
+과제 1: freeglut가 설치된 환경에서 OpenGL 윈도우를 띄우고 창의 타이틀바에 자신의 이름을 새긴다.
 
 ------------------
 
@@ -61,9 +64,7 @@
 [STBImage.cpp](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.cpp)
 [STBImage.h](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.h)
 
-#### 과제
 
-과제 1: freeglut가 설치된 환경에서 OpenGL 윈도우를 띄우고 창의 타이틀바에 자신의 이름을 새긴다.
 
 
 #### 수시평가
