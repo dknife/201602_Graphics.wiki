@@ -79,3 +79,6 @@ MS Windows용 freeglut 라이브러리:
 [32비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_32.zip)
 
 [64비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_64.zip)
+
+http://www.cs.uregina.ca/Links/class-info/315/WWW/Lab1/GLUT/windows.html
+
