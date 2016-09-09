@@ -29,7 +29,8 @@
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex01_FirstOpenGL/Ex01_FirstOpenGL/main.cpp)
 
 [실습 1-2 - 움직이는 점 애니메이션]
-(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex01_FirstOpenGL/Ex01_FirstOpenGL/main.cpp)
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex01_2_GLAnimation/Ex01_2_GLAnimation/main.cpp)
+
 -----------------------
 
 #### 강의 노트 
