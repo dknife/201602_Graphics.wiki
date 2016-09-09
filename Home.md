@@ -25,6 +25,8 @@
 #### 실습
 
 
+<img src=https://github.com/dknife/201502_Graphics/blob/master/ExCodes/images/Ex0901_meshPoints.PNG height=100>
+
 [실습 1-1 - OpenGL 윈도 생성]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex01_FirstOpenGL/Ex01_FirstOpenGL/main.cpp)
 
