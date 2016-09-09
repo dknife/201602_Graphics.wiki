@@ -18,14 +18,18 @@
 
 과제 1: freeglut가 설치된 환경에서 OpenGL 윈도우를 띄우고 창의 타이틀바에 자신의 이름을 새긴다.
 
+과제 2: 실습 1-2를 참조하여 삼각형이 움직이는 프로그램을 작성하라.
+
 ------------------
 
 #### 실습
 
 
-[실습 1 - OpenGL 윈도 생성]
+[실습 1-1 - OpenGL 윈도 생성]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex01_FirstOpenGL/Ex01_FirstOpenGL/main.cpp)
 
+[실습 1-2 - 움직이는 점 애니메이션]
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex01_FirstOpenGL/Ex01_FirstOpenGL/main.cpp)
 -----------------------
 
 #### 강의 노트 
