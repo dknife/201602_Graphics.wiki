@@ -27,6 +27,12 @@
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/FirstGL.PNG height=100>
 
+[실습 2-1 - 프리미티브 연습]
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex01_FirstOpenGL/Ex01_FirstOpenGL/main.cpp)
+
+
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/FirstGL.PNG height=100>
+
 [실습 1-1 - OpenGL 윈도 생성]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex01_FirstOpenGL/Ex01_FirstOpenGL/main.cpp)
 
