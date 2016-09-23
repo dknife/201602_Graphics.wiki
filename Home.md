@@ -29,6 +29,9 @@
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex02_Cart.PNG height=100>
 
+[실습 2-2 - 프리미티브 연습 2]
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/EX02_Primitives/EX02_Primitives/main.cpp)
+
 [실습 2-1 - 프리미티브 연습]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/EX02_Primitives/EX02_Primitives/main.cpp)
 
