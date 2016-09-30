@@ -33,7 +33,7 @@
 
 
 [실습 3-2 - 카메라 설정 기초 (glOrtho + zoom)]
-(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex03_01_Reshape/Ex03_01_Reshape/main.cpp)
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex03_02_Zoom/Ex03_02_Zoom/main.cpp)
 
 
 
