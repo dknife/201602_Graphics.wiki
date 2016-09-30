@@ -38,7 +38,7 @@
 
 
 [실습 3-3 - 카메라 설정 기초 (gluPerspective)]
-(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex03_01_Reshape/Ex03_01_Reshape/main.cpp)
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex03_03_Perspective/Ex03_03_Perspective/main.cpp)
 
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex02_Cart.PNG height=100>
