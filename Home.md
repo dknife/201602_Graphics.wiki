@@ -26,8 +26,7 @@
 
 #### 실습
 
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex02_Cart.PNG height=100>
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex02_circles.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/reshape.PNG height=100>
 
 [실습 3-1 - 카메라 설정 기초 (glOrtho)]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex03_01_Reshape/Ex03_01_Reshape/main.cpp)
