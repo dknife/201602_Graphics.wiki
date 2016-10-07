@@ -34,7 +34,7 @@
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex04_01_TransformBasic/Ex04_01_TransformBasic/main.cpp)
 
 [실습 4-2 - 변환 기초 (회전)]
-(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex04_01_TransformBasic/Ex04_01_TransformBasic/main.cpp)
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex04_02_Rotate/Ex04_02_Rotate/main.cpp)
 
 [실습 4-3 - 변환 기초 (태양, 지구, 달의 궤도)]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex04_03_Orbit/Ex04_03_Orbit/main.cpp)
