@@ -30,7 +30,7 @@
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/rotate.PNG height=100>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/orbit.PNG height=100>
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/rotate.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/orbit2.PNG height=100>
 
 [실습 4-1 - 변환 기초 (이동)]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex04_01_TransformBasic/Ex04_01_TransformBasic/main.cpp)
