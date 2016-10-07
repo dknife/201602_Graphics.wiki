@@ -28,6 +28,12 @@
 
 #### 실습
 
+<img src= height=100>
+
+[실습 4-1 - 변환 기초 (이동)]
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex03_01_Reshape/Ex03_01_Reshape/main.cpp)
+
+
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/reshape.PNG height=100>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/perspective.PNG height=100>
 
