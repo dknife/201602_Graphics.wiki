@@ -28,12 +28,17 @@
 
 #### 실습
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/solarSystem1.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/robotArm.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/robotArm2.PNG height=100>
 
 [실습 5-1 - 태양계]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex05_01_SoloarSystem/Ex05_01_SoloarSystem/main.cpp)
 
 [실습 5-2 - 로봇 팔]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex05_02_RobotArm/Ex05_02_RobotArm/main.cpp)
+
+[실습 5-3 - 로봇 팔 2]
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex05_03_RobotArmAni/Ex05_03_RobotArmAni/main.cpp)
 
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/rotate.PNG height=100>
