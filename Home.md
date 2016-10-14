@@ -32,6 +32,9 @@
 [실습 5-1 - 태양계]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex05_01_SoloarSystem/Ex05_01_SoloarSystem/main.cpp)
 
+[실습 5-2 - 로봇 팔]
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex05_01_SoloarSystem/Ex05_01_SoloarSystem/main.cpp)
+
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/rotate.PNG height=100>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/orbit.PNG height=100>
