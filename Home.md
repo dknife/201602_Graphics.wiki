@@ -33,7 +33,7 @@
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex05_01_SoloarSystem/Ex05_01_SoloarSystem/main.cpp)
 
 [실습 5-2 - 로봇 팔]
-(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex05_01_SoloarSystem/Ex05_01_SoloarSystem/main.cpp)
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex05_02_RobotArm/Ex05_02_RobotArm/main.cpp)
 
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/rotate.PNG height=100>
