@@ -30,8 +30,8 @@
 
 #### 실습
 
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex06Light00.PNG height=100>
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex06LightEnhanced.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex06Light00.PNG height=150>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex06LightEnhanced.PNG height=150>
 
 [실습 6-1- 조명 시작]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex06_LightStart/Ex06_LightStart/main.cpp)
@@ -40,14 +40,14 @@
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex06_02_lightEnhanced/Ex06_02_lightEnhanced/main.cpp)
 
 
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/midTermTank.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/midTermTank.PNG height=150>
 
 [중간고사 - 탱크]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/MidTerm/MidTerm/tank.cpp)
 
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/solarSystem1.PNG height=100>
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/robotArm.PNG height=100>
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/robotArm2.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/solarSystem1.PNG height=150>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/robotArm.PNG height=150>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/robotArm2.PNG height=150>
 
 [실습 5-1 - 태양계]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex05_01_SoloarSystem/Ex05_01_SoloarSystem/main.cpp)
@@ -59,9 +59,9 @@
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex05_03_RobotArmAni/Ex05_03_RobotArmAni/main.cpp)
 
 
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/rotate.PNG height=100>
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/orbit.PNG height=100>
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/orbit2.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/rotate.PNG height=150>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/orbit.PNG height=150>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/orbit2.PNG height=150>
 
 [실습 4-1 - 변환 기초 (이동)]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex04_01_TransformBasic/Ex04_01_TransformBasic/main.cpp)
@@ -72,8 +72,8 @@
 [실습 4-3 - 변환 기초 (태양, 지구, 달의 궤도)]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex04_03_Orbit/Ex04_03_Orbit/main.cpp)
 
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/reshape.PNG height=100>
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/perspective.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/reshape.PNG height=150>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/perspective.PNG height=150>
 
 [실습 3-1 - 카메라 설정 기초 (glOrtho)]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex03_01_Reshape/Ex03_01_Reshape/main.cpp)
@@ -88,8 +88,8 @@
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex03_03_Perspective/Ex03_03_Perspective/main.cpp)
 
 
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex02_Cart.PNG height=100>
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex02_circles.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex02_Cart.PNG height=150>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex02_circles.PNG height=150>
 
 [실습 2-2 - 프리미티브 연습 2]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex02_02_Circles/Ex02_02_Circles/main.cpp)
@@ -98,7 +98,7 @@
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/EX02_Primitives/EX02_Primitives/main.cpp)
 
 
-<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/FirstGL.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/FirstGL.PNG height=150>
 
 [실습 1-1 - OpenGL 윈도 생성]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex01_FirstOpenGL/Ex01_FirstOpenGL/main.cpp)
