@@ -36,7 +36,7 @@
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex06_LightStart/Ex06_LightStart/main.cpp)
 
 [실습 6-2- 조명 개선]
-(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex06_LightStart/Ex06_LightStart/main.cpp)
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex06_02_lightEnhanced/Ex06_02_lightEnhanced/main.cpp)
 
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/midTermTank.PNG height=100>
