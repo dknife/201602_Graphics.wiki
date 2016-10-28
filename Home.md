@@ -27,6 +27,10 @@
 ------------------
 
 #### 실습
+
+[중간고사 - 태양계]
+()
+
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/solarSystem1.PNG height=100>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/robotArm.PNG height=100>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/robotArm2.PNG height=100>
