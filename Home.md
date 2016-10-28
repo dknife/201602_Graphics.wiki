@@ -31,6 +31,7 @@
 #### 실습
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex06Light00.PNG height=100>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex06LightEnhanced.PNG height=100>
 
 [실습 6-1- 조명 시작]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex06_LightStart/Ex06_LightStart/main.cpp)
