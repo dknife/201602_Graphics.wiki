@@ -30,6 +30,9 @@
 
 #### 실습
 
+[실습 7-1- 간단한 게임]
+()
+
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex06Light00.PNG height=150>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex06LightEnhanced.PNG height=150>
 
