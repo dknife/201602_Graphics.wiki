@@ -1,4 +1,4 @@
-<pre>
+``` c++
 #ifndef LIGHT_YMKANG_20161103
 #define LIGHT_YMKANG_20161103
 
@@ -8,4 +8,5 @@ void SetLighting(void);
 void SetLightPosition(void);
 
 #endif
-</pre>
+
+```
