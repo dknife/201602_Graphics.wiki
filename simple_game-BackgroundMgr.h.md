@@ -1,4 +1,4 @@
-<pre>
+``` c++
 
 #ifndef BACKGROUNDMGR_HH_YMKANG_20161103
 #define BACKGROUNDMGR_HH_YMKANG_20161103
@@ -9,4 +9,4 @@ void drawAxes(float size);
 
 #endif
 
-</pre>
+```
