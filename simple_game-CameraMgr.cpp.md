@@ -1,4 +1,4 @@
-<pre>
+``` c++
 
 #include "OpenGLHeaders.h"
 #include "CameraMgr.h"
@@ -16,4 +16,4 @@ void UpdateAspectRatio(float asp) {
 	aspRatio = asp;
 }
 
-</pre>
+```
