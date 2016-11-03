@@ -1,4 +1,4 @@
-<pre>
+``` c++
 
 
 #include "OpenGLHeaders.h"
@@ -27,5 +27,4 @@ void drawAxes(float size) {
 	glEnd();
 }
 
-
-</pre>
+```
