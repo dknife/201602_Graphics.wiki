@@ -33,6 +33,9 @@
 [실습 7-1- 간단한 게임]
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/SimpleGame/SimpleGame)
 
+[실습 7-2- 간단한 게임 조작기능]
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex07_SimpleGame/Ex07_SimpleGame)
+
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex06Light00.PNG height=150>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/Ex06LightEnhanced.PNG height=150>
 
