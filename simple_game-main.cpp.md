@@ -1,4 +1,4 @@
-<pre>
+```c++
 
 #include "OpenGLHeaders.h"
 #include "LightMgr.h"
@@ -77,4 +77,4 @@ int main(int argc, char **argv) {
 	return 1;
 }
 
-</pre>
+```
