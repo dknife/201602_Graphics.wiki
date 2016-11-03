@@ -1,3 +1,5 @@
+<pre?
+
 #include "OpenGLHeaders.h"
 #include "LightMgr.h"
 #include "CameraMgr.h"
@@ -74,3 +76,5 @@ int main(int argc, char **argv) {
 	glutMainLoop();
 	return 1;
 }
+
+</pre>
