@@ -1,4 +1,4 @@
-<pre>
+```c++
 #include "LightMgr.h"
 
 //light parameters
@@ -31,4 +31,4 @@ void SetLightPosition(void) {
 	glLightfv(GL_LIGHT0, GL_POSITION, lit_position);
 }
 
-</pre>
+```
