@@ -31,7 +31,7 @@
 #### 실습
 
 [실습 8-1- 조명 실습을 위한 OpenGL 코드]
-(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/SimpleGame/SimpleGame)
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex08_01_Lights/Ex08_01_Lights)
 
 [실습 7-1- 간단한 게임]
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/SimpleGame/SimpleGame)
