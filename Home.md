@@ -32,7 +32,7 @@
 
 #### 실습
 
-[실습 8-1- 법선을 이용한 조명 렌더링을 위한 지형 데이터 생성]
+[실습 9-1- 법선을 이용한 조명 렌더링을 위한 지형 데이터 생성]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex09_LightWithMyGeometry/Ex09_LightWithMyGeometry/main.cpp)
 
 [실습 8-1- 조명 실습을 위한 OpenGL 코드]
