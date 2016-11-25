@@ -32,6 +32,9 @@
 
 #### 실습
 
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/mesh.PNG height=150>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/meshclass.PNG height=150>
+
 [실습 10-1- 간단한 메시 읽기]
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_MeshSimple/Ex10_MeshSimple)
 
