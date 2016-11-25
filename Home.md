@@ -33,7 +33,7 @@
 #### 실습
 
 [실습 10-1- 간단한 메시 읽기]
-(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex09_LightWithMyGeometry/Ex09_LightWithMyGeometry/main.cpp)
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_MeshSimple/Ex10_MeshSimple)
 
 
 [실습 9-1- 법선을 이용한 조명 렌더링을 위한 지형 데이터 생성]
