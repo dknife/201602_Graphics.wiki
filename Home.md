@@ -36,7 +36,7 @@
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_MeshSimple/Ex10_MeshSimple)
 
 [실습 10-2- 메시 클래스 구현]
-(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_MeshSimple/Ex10_MeshSimple)
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_02_MeshClass/Ex10_02_MeshClass)
 
 
 [실습 9-1- 법선을 이용한 조명 렌더링을 위한 지형 데이터 생성]
