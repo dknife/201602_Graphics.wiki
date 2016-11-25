@@ -42,6 +42,9 @@
 [실습 10-2- 메시 클래스 구현]
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_02_MeshClass/Ex10_02_MeshClass)
 
+[실습 10-2- 메시 클래스 구현]
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_02_MeshClass/Ex10_02_MeshClass)
+
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/mesh.PNG height=150>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/meshclass.PNG height=150>
 
