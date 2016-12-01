@@ -37,6 +37,7 @@
 
 #### 실습
 
+[실습 11 보조 자료 - STBImage library] (https://drive.google.com/file/d/0B96J3vKcFScNS1Q3VTJabk55ZUU/view?usp=sharing)
 
 
 [실습 10-1- 간단한 메시 읽기]
