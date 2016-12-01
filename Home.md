@@ -192,6 +192,10 @@
 
 [[2016SmoothMeshTemp]]
 
+[[2016T1_sample]]
+
+[[2016T2_sample]]
+
 
 #### 수시평가
 
