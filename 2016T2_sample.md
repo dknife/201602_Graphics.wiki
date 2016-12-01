@@ -1,3 +1,5 @@
+``` c++
+
 #include <Windows.h>
 #include <gl/GL.h>
 #include <gl/glut.h>
@@ -61,3 +63,5 @@ int main(int argc, char **argv) {
 
 	return 0;
 }
+
+```
