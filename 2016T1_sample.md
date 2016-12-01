@@ -4,7 +4,7 @@
 #include <gl/GL.h>
 #include <gl/glut.h>
 
-#define TEXSIZE 256
+#define TEXSIZE 2
 GLubyte myTex[TEXSIZE][TEXSIZE][3];
 
 void CreateTexture(void) {
