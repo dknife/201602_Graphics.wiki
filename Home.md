@@ -184,8 +184,7 @@
 
 [강의 8 보조 자료 - STB Image Loader]
 
-[STBImage.cpp](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.cpp)
-[STBImage.h](https://github.com/dknife/201502_Graphics/blob/master/ExCodes/STBImage.h)
+
 
 
 [[SimpleGame_frame]]
@@ -195,7 +194,8 @@
 [[2016T1_sample]]
 
 [[2016T2_sample]]
-
+- [[2016 STBImage.cpp]]
+- [[2016 STBImage.h]]
 
 #### 수시평가
 
