@@ -42,6 +42,9 @@
 [실습 11-1- 간단한 텍스처 생성]
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex11_01_TextureSimple/Ex11_01_TextureSimple/main.cpp)
 
+[실습 11-2- 텍스처 파라미터]
+()
+
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/textureSimple.PNG height=150>
 
 [실습 10-1- 간단한 메시 읽기]
