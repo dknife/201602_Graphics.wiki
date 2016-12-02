@@ -49,6 +49,10 @@
 [실습 10-3- 메시 플랫 셰이딩]
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_03_MeshClassUpdate/Ex10_03_MeshClassUpdate)
 
+[실습 10-4- 메시 스무드 셰이딩]
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_03_MeshClassUpdate/Ex10_03_MeshClassUpdate)
+
+
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/mesh.PNG height=150>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/meshclass.PNG height=150>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/meshFlat.PNG height=150>
