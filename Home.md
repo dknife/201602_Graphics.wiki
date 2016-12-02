@@ -49,7 +49,7 @@
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex11_03_imageLoad/Ex11_03_imageLoad)
 
 [실습 11-4- 텍스처 자동 생성]
-(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex11_03_imageLoad/Ex11_03_imageLoad)
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex_11_04_TexGen/Ex_11_04_TexGen)
 
 
 
