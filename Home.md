@@ -46,7 +46,7 @@
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex11_2_TextureParameters/Ex11_2_TextureParameters/main.cpp)
 
 [실습 11-3- 텍스처 이미지 로딩]
-()
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex11_03_imageLoad/Ex11_03_imageLoad)
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/textureSimple.PNG height=150>
 
