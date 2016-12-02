@@ -43,7 +43,7 @@
 (https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex11_01_TextureSimple/Ex11_01_TextureSimple/main.cpp)
 
 [실습 11-2- 텍스처 파라미터]
-()
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex11_2_TextureParameters/Ex11_2_TextureParameters/main.cpp)
 
 [실습 11-3- 텍스처 이미지 로딩]
 ()
