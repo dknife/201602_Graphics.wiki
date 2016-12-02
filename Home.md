@@ -48,9 +48,15 @@
 [실습 11-3- 텍스처 이미지 로딩]
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex11_03_imageLoad/Ex11_03_imageLoad)
 
+[실습 11-4- 텍스처 자동 생성]
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex11_03_imageLoad/Ex11_03_imageLoad)
+
+
+
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/textureSimple.PNG height=150>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/texParameters.PNG height=150>
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/textureImage.PNG height=150>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/spheremap.PNG height=150>
 
 [실습 10-1- 간단한 메시 읽기]
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_MeshSimple/Ex10_MeshSimple)
