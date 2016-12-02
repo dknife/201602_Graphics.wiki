@@ -50,7 +50,7 @@
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_03_MeshClassUpdate/Ex10_03_MeshClassUpdate)
 
 [실습 10-4- 메시 스무드 셰이딩]
-(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_03_MeshClassUpdate/Ex10_03_MeshClassUpdate)
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_5_SmoothMesh/Ex10_5_SmoothMesh)
 
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/mesh.PNG height=150>
