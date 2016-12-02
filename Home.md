@@ -39,8 +39,10 @@
 
 [실습 11 보조 자료 - STBImage library] (https://drive.google.com/file/d/0B96J3vKcFScNS1Q3VTJabk55ZUU/view?usp=sharing)
 
-[실습 10-1- 간단한 텍스처 생성]
-()
+[실습 11-1- 간단한 텍스처 생성]
+(https://github.com/dknife/201602_Graphics/blob/master/Ex_code/Ex11_01_TextureSimple/Ex11_01_TextureSimple/main.cpp)
+
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/textureSimple.PNG height=150>
 
 [실습 10-1- 간단한 메시 읽기]
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex10_MeshSimple/Ex10_MeshSimple)
