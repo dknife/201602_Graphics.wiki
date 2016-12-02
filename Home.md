@@ -45,6 +45,9 @@
 [실습 11-2- 텍스처 파라미터]
 ()
 
+[실습 11-3- 텍스처 이미지 로딩]
+()
+
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/textureSimple.PNG height=150>
 
 [실습 10-1- 간단한 메시 읽기]
