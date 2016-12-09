@@ -44,6 +44,9 @@
 [실습 12-1- 복수의 텍스처 사용]
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex12_01_MultipleTextures/Ex12_01_MultipleTextures)
 
+[실습 12-2- multitexture  : Glew 사용]
+()
+
 
 [실습 11 보조 자료 - STBImage library] (https://drive.google.com/file/d/0B96J3vKcFScNS1Q3VTJabk55ZUU/view?usp=sharing)
 
