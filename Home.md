@@ -33,9 +33,15 @@
 
 과제 8: 플랫 셰이딩으로 구현된 메시 그리기를 개선하여 정점별 법선 벡터를 계산하고 이를 이용하여 부드러운 셰이딩이 가능하도록 하라.
 
+과제 9: 텍스처 좌표 자동 생성
+
 ------------------
 
 #### 실습
+
+[실습 12-1- 복수의 텍스처 사용]
+()
+
 
 [실습 11 보조 자료 - STBImage library] (https://drive.google.com/file/d/0B96J3vKcFScNS1Q3VTJabk55ZUU/view?usp=sharing)
 
