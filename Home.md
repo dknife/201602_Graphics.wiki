@@ -39,7 +39,7 @@
 
 #### 실습
 
-[[실습 12 보조 자료 - 윈도우에서 multitexture 구현시 필요한 GLEW 라이브러리]]
+[[실습 12 보조 자료 - GLEW 라이브러리]] - 윈도우에서 multitexture 구현시 필요
 
 [실습 12-1- 복수의 텍스처 사용]
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex12_01_MultipleTextures/Ex12_01_MultipleTextures)
