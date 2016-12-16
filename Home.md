@@ -37,6 +37,12 @@
 
 ------------------
 
+#### 기말고사 
+[고사 모범 답안 ]
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex12_02_multitexture/Ex12_02_multitexture)
+
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/finalExam.PNG height=150>
+
 #### 실습
 
 [[실습 12 보조 자료 - GLEW 라이브러리]] - 윈도우에서 multitexture 구현시 필요
