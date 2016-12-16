@@ -39,7 +39,7 @@
 
 #### 기말고사 
 [고사 모범 답안 ]
-(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/FinalExam/)
+(https://github.com/dknife/201602_Graphics/tree/master/Ex_code/FinalExam/FinalExam)
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/finalExam.PNG height=150>
 
