@@ -48,6 +48,7 @@
 (https://github.com/dknife/201602_Graphics/tree/master/Ex_code/Ex12_02_multitexture/Ex12_02_multitexture)
 
 <img src=https://github.com/dknife/201602_Graphics/blob/master/Images/multipleTextures.PNG height=150>
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/multitexture.PNG height=150>
 
 
 [실습 11 보조 자료 - STBImage library] (https://drive.google.com/file/d/0B96J3vKcFScNS1Q3VTJabk55ZUU/view?usp=sharing)
